@@ -10,7 +10,7 @@ mouse, and even climbs onto your other windows.
 一个透明、置顶的 **C 罗桌面宠物**（红色曼联球衣）。他会在屏幕底部走动、做各种
 招牌动作（SIUUU、冥想、滑跪、倒钩……）、响应鼠标，还能站到你其他窗口的边缘上。
 
-![Preview of all poses](preview.png)
+![Demo](demo.gif)
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![PyQt5](https://img.shields.io/badge/GUI-PyQt5-41CD52)
