@@ -1,0 +1,5 @@
+PyQt5>=5.15
+# Windows-only, enables collision with other application windows.
+# Safe to omit on macOS/Linux (the app auto-detects and falls back to the
+# screen bottom edge as the floor).
+pywin32; sys_platform == "win32"
