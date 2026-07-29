@@ -11,6 +11,7 @@ mouse, and even climbs onto your other windows.
 招牌动作（SIUUU、冥想、滑跪、倒钩……）、响应鼠标，还能站到你其他窗口的边缘上。
 
 ![Demo](demo.gif)
+![Preview of all poses](preview.png)
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![PyQt5](https://img.shields.io/badge/GUI-PyQt5-41CD52)
